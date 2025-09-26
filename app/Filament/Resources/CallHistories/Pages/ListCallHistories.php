@@ -10,10 +10,4 @@ class ListCallHistories extends ListRecords
 {
     protected static string $resource = CallHistoryResource::class;
 
-    protected function getHeaderActions(): array
-    {
-        return [
-            CreateAction::make(),
-        ];
-    }
 }

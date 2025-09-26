@@ -18,7 +18,7 @@ class ConsentMail extends Mailable
     public function build()
     {
         // Build consent link using ngrok base URL
-        $ngrokBaseUrl = rtrim(env('NGROK_URL', 'https://a6c973b86d93.ngrok-free.app'), '/');
+        $ngrokBaseUrl = rtrim(env('NGROK_URL', '  https://928c73883e64.ngrok-free.app'), '/');
         $relativeConsentPath = route('consent.agree', ['token' => $this->customer->consent_token], false);
         // Append query to bypass ngrok browser warning page
         $separator = str_contains($relativeConsentPath, '?') ? '&' : '?';
